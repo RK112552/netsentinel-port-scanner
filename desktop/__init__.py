@@ -1,0 +1,1 @@
+"""Native NetSentinel desktop application."""
